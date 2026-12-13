@@ -1,0 +1,13 @@
+# 构建中间产物
+build/
+*.idsig
+javac.*.args
+
+# 旧版本 APK（只保留当前交付版）
+EF52-Control-v1.0.apk
+EF52-Control-v1.1.apk
+EF52-Control-v1.1.apk.idsig
+
+# 签名密钥（不提交）
+*.keystore
+*.jks
